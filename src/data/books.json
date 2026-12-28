@@ -1,0 +1,704 @@
+[
+  {
+    "id": 1,
+    "title": "Steve Jobs",
+    "author": "Walter Isaacson",
+    "category": "Biografi",
+    "summary": "Biografi resmi yang ditulis dari puluhan wawancara dengan Steve Jobs, keluarganya, sahabat, dan rivalnya. Kisahnya memperlihatkan sosok yang jenius sekaligus sulit, yang percaya bahwa teknologi terbaik lahir ketika rekayasa bertemu seni dan humaniora.",
+    "chapters": [
+      {
+        "title": "Masa muda dan pencarian jati diri",
+        "summary": "Jobs tumbuh sebagai anak adopsi di Silicon Valley, lalu menempuh jalan yang tidak biasa: kuliah kaligrafi, perjalanan ke India, dan ketertarikan pada Zen. Pengalaman itu membentuk selera visualnya yang kemudian terlihat di setiap produk Apple.",
+        "takeaway": "Rasa ingin tahu lintas bidang bisa menjadi keunggulan yang tidak terduga."
+      },
+      {
+        "title": "Garasi dan lahirnya Apple",
+        "summary": "Bersama Steve Wozniak, Jobs merakit komputer pertama di garasi orang tuanya. Ia melihat komputer bukan sekadar mesin untuk penghobi, melainkan produk pribadi yang harus mudah dipakai siapa saja.",
+        "takeaway": "Teknologi hebat terasa sederhana bagi orang yang memakainya."
+      },
+      {
+        "title": "Macintosh dan obsesi pada detail",
+        "summary": "Tim Macintosh didorong bekerja seperti seniman. Jobs bahkan menuntut papan sirkuit di dalam komputer terlihat rapi, meski tidak akan pernah dilihat pembeli.",
+        "takeaway": "Kualitas sejati terlihat bahkan pada bagian yang tersembunyi."
+      },
+      {
+        "title": "Diusir dari Apple dan masa NeXT",
+        "summary": "Konflik internal membuat Jobs keluar dari perusahaan yang ia dirikan. Di NeXT dan Pixar ia belajar dari kegagalan, membangun tim kreatif, dan memahami pentingnya kolaborasi.",
+        "takeaway": "Kegagalan besar bisa menjadi masa belajar yang paling berharga."
+      },
+      {
+        "title": "Kembali dan kebangkitan Apple",
+        "summary": "Setelah Apple membeli NeXT, Jobs kembali dan memangkas lini produk yang berantakan. iMac, iPod, iTunes, iPhone, dan iPad lahir dari fokus pada sedikit produk yang dibuat sangat baik.",
+        "takeaway": "Fokus berarti berani mengatakan tidak pada banyak hal baik."
+      },
+      {
+        "title": "Warisan: pertemuan teknologi dan seni",
+        "summary": "Jobs ingin meninggalkan produk yang berada di persimpangan teknologi dan humaniora. Ia percaya bahwa orang sering belum tahu apa yang mereka inginkan sampai kita menunjukkannya.",
+        "takeaway": "Pahami kebutuhan terdalam pengguna, bukan hanya permintaan yang mereka ucapkan."
+      }
+    ]
+  },
+  {
+    "id": 2,
+    "title": "The Design of Everyday Things",
+    "author": "Don Norman",
+    "category": "Desain",
+    "summary": "Buku klasik tentang mengapa benda sehari-hari terasa mudah atau justru membingungkan. Norman menunjukkan bahwa ketika seseorang kesulitan memakai pintu, kompor, atau aplikasi, masalahnya hampir selalu ada pada desain, bukan pada penggunanya.",
+    "chapters": [
+      {
+        "title": "Psikopatologi benda sehari-hari",
+        "summary": "Pintu yang salah dorong atau saklar lampu yang membingungkan membuat orang menyalahkan diri sendiri. Padahal desain yang baik seharusnya memberi petunjuk jelas tentang cara memakainya.",
+        "takeaway": "Jika banyak orang salah memakai sesuatu, perbaiki desainnya."
+      },
+      {
+        "title": "Psikologi tindakan sehari-hari",
+        "summary": "Setiap tindakan melewati tujuan, rencana, pelaksanaan, persepsi, penafsiran, dan evaluasi. Desainer perlu menjembatani jarak antara niat pengguna dan apa yang sebenarnya terjadi.",
+        "takeaway": "Buat hasil tindakan mudah dilihat dan dipahami."
+      },
+      {
+        "title": "Pengetahuan di kepala dan di dunia",
+        "summary": "Kita tidak perlu menghafal semua hal jika lingkungan memberi isyarat. Label, bentuk, dan tata letak yang baik menyimpan informasi di dunia sehingga beban ingatan berkurang.",
+        "takeaway": "Letakkan petunjuk di tempat yang langsung terlihat."
+      },
+      {
+        "title": "Mengetahui apa yang harus dilakukan",
+        "summary": "Affordance, signifier, pemetaan, dan umpan balik membantu pengguna menebak fungsi benda. Pemetaan yang alami, misalnya saklar yang sesuai posisi lampu, mengurangi kesalahan.",
+        "takeaway": "Hubungkan kontrol dengan hasilnya secara logis dan alami."
+      },
+      {
+        "title": "Kesalahan manusia adalah kesalahan desain",
+        "summary": "Kesalahan sering terjadi karena slip atau kekeliruan yang bisa dicegah. Desain yang membatasi tindakan berbahaya dan memberi peringatan membuat kesalahan tidak berakibat fatal.",
+        "takeaway": "Rancang sistem yang memaafkan kesalahan manusia."
+      },
+      {
+        "title": "Desain yang berpusat pada manusia",
+        "summary": "Proses desain yang baik dimulai dari mengamati pengguna, membuat prototipe, menguji, lalu memperbaiki berulang kali. Tantangan nyata justru sering muncul setelah produk dipakai di dunia nyata.",
+        "takeaway": "Uji dengan pengguna sungguhan sejak awal dan ulangi terus."
+      }
+    ]
+  },
+  {
+    "id": 3,
+    "title": "Good to Great",
+    "author": "Jim Collins",
+    "category": "Bisnis",
+    "summary": "Hasil riset bertahun-tahun tentang perusahaan yang melompat dari biasa saja menjadi luar biasa dan mempertahankan hasil itu. Collins menemukan pola yang berulang: kepemimpinan rendah hati, orang yang tepat, kejujuran menghadapi fakta, dan disiplin yang konsisten.",
+    "chapters": [
+      {
+        "title": "Kepemimpinan Level 5",
+        "summary": "Pemimpin yang membawa perusahaan menjadi hebat biasanya rendah hati secara pribadi tetapi sangat teguh secara profesional. Mereka mengutamakan perusahaan, bukan citra diri.",
+        "takeaway": "Kerendahan hati dan tekad bisa berjalan bersama."
+      },
+      {
+        "title": "Orang dulu, baru arah",
+        "summary": "Sebelum menentukan strategi, perusahaan hebat memastikan orang yang tepat ada di dalam bus dan orang yang salah turun. Dengan orang yang tepat, banyak masalah motivasi hilang dengan sendirinya.",
+        "takeaway": "Tempatkan orang yang tepat sebelum memilih tujuan."
+      },
+      {
+        "title": "Hadapi fakta brutal",
+        "summary": "Perusahaan hebat berani melihat kenyataan pahit tanpa kehilangan keyakinan bahwa mereka akan menang. Budaya di mana kebenaran bisa disampaikan membuat keputusan lebih sehat.",
+        "takeaway": "Jujur pada kenyataan, tetapi tetap yakin pada tujuan."
+      },
+      {
+        "title": "Konsep Landak",
+        "summary": "Strategi terbaik berada di pertemuan tiga lingkaran: apa yang bisa kita lakukan terbaik di dunia, apa yang menggerakkan mesin ekonomi, dan apa yang paling kita cintai.",
+        "takeaway": "Sederhanakan strategi pada satu hal yang bisa kamu kuasai."
+      },
+      {
+        "title": "Budaya disiplin",
+        "summary": "Kebebasan dan tanggung jawab tumbuh dalam kerangka yang disiplin. Orang yang disiplin tidak membutuhkan hierarki yang kaku untuk melakukan pekerjaan terbaiknya.",
+        "takeaway": "Disiplin pada konsep inti, lalu beri kebebasan di dalamnya."
+      },
+      {
+        "title": "Roda gila dan akselerator teknologi",
+        "summary": "Perubahan besar tidak terjadi dalam satu dorongan dramatis, melainkan seperti roda berat yang terus didorong ke arah yang sama. Teknologi dipakai untuk mempercepat momentum, bukan menciptakannya.",
+        "takeaway": "Konsistensi jangka panjang mengalahkan lompatan sesaat."
+      }
+    ]
+  },
+  {
+    "id": 4,
+    "title": "The Hard Thing About Hard Things",
+    "author": "Ben Horowitz",
+    "category": "Kepemimpinan",
+    "summary": "Panduan jujur tentang sisi sulit membangun dan memimpin perusahaan yang jarang dibahas buku bisnis lain. Horowitz berbagi pengalaman sebagai pendiri dan CEO saat menghadapi PHK, konflik, krisis kas, dan keputusan yang tidak punya jawaban sempurna.",
+    "chapters": [
+      {
+        "title": "Dari kesulitan menuju jalan keluar",
+        "summary": "Horowitz menceritakan masa ketika perusahaannya nyaris bangkrut dan harus mengambil keputusan menyakitkan. Ia belajar bahwa dalam krisis, pemimpin tetap harus mencari jalan keluar sekecil apa pun.",
+        "takeaway": "Tidak ada resep untuk semua masalah sulit; hadapi satu per satu."
+      },
+      {
+        "title": "CEO masa damai dan masa perang",
+        "summary": "Memimpin saat kondisi stabil berbeda dengan memimpin saat perusahaan terancam. Pemimpin perlu tahu kapan harus memberi ruang dan kapan harus bertindak cepat dan tegas.",
+        "takeaway": "Sesuaikan gaya kepemimpinan dengan kondisi perusahaan."
+      },
+      {
+        "title": "Merawat orang, produk, dan laba",
+        "summary": "Perusahaan yang baik menjaga karyawannya, membangun produk yang disukai, dan menghasilkan keuntungan. Mengabaikan salah satunya akan merusak dua lainnya.",
+        "takeaway": "Utamakan manusia tanpa melupakan hasil bisnis."
+      },
+      {
+        "title": "PHK dan kabar buruk",
+        "summary": "Menyampaikan kabar buruk dengan jujur, cepat, dan penuh hormat menjaga kepercayaan tim. Menunda atau menyamarkan masalah justru memperbesar kerusakan.",
+        "takeaway": "Sampaikan kabar buruk secara langsung dan manusiawi."
+      },
+      {
+        "title": "Merekrut dan membangun eksekutif",
+        "summary": "Eksekutif yang tepat harus cocok dengan tahap perusahaan. Proses perekrutan, pelatihan, dan evaluasi yang jelas mencegah salah pilih yang mahal.",
+        "takeaway": "Rekrut untuk kebutuhan saat ini, bukan untuk citra."
+      },
+      {
+        "title": "Keteguhan mental pendiri",
+        "summary": "Kesepian dan tekanan adalah bagian dari pekerjaan CEO. Kemampuan untuk terus melangkah saat tidak ada jawaban mudah menjadi pembeda utama.",
+        "takeaway": "Keberanian bertahan sering lebih penting daripada kecerdasan."
+      }
+    ]
+  },
+  {
+    "id": 5,
+    "title": "Creativity, Inc.",
+    "author": "Ed Catmull",
+    "category": "Kreativitas",
+    "summary": "Pendiri Pixar menceritakan bagaimana studio itu membangun budaya yang melindungi ide baru dan terus menghasilkan film yang dicintai. Buku ini membahas cara mengelola orang kreatif, menerima kegagalan, dan menjaga kejujuran dalam organisasi.",
+    "chapters": [
+      {
+        "title": "Awal mula mimpi animasi komputer",
+        "summary": "Catmull sejak muda bermimpi membuat film animasi dengan komputer. Perjalanan panjang menuju Toy Story menunjukkan bahwa visi besar membutuhkan kesabaran dan teknologi yang terus berkembang.",
+        "takeaway": "Visi besar tumbuh lewat eksperimen yang tekun."
+      },
+      {
+        "title": "Melindungi ide yang masih bayi",
+        "summary": "Ide baru selalu rapuh dan belum sempurna. Jika dinilai terlalu cepat dengan standar hasil akhir, ide itu bisa mati sebelum sempat berkembang.",
+        "takeaway": "Beri ide baru waktu dan ruang untuk tumbuh."
+      },
+      {
+        "title": "Braintrust dan kejujuran",
+        "summary": "Pixar membentuk kelompok pembuat film yang memberi kritik jujur tanpa wewenang memerintah. Masukan yang terus terang membantu sutradara melihat masalah yang tidak mereka sadari.",
+        "takeaway": "Ciptakan ruang kritik yang jujur tetapi tidak menghakimi."
+      },
+      {
+        "title": "Kegagalan sebagai bagian proses",
+        "summary": "Hampir setiap film Pixar pernah berada di titik buruk sebelum menjadi bagus. Kegagalan dipandang sebagai konsekuensi mencoba hal baru, bukan alasan untuk berhenti.",
+        "takeaway": "Anggap kegagalan sebagai biaya belajar, bukan aib."
+      },
+      {
+        "title": "Mengatasi hambatan komunikasi",
+        "summary": "Struktur organisasi bisa membuat orang takut berbicara. Pemimpin perlu sengaja membuka jalur komunikasi agar masalah muncul ke permukaan.",
+        "takeaway": "Dengarkan orang di semua tingkat organisasi."
+      },
+      {
+        "title": "Menjaga budaya tetap hidup",
+        "summary": "Keberhasilan bisa membuat organisasi lengah dan takut berubah. Catmull menekankan pentingnya terus memeriksa kebiasaan agar budaya kreatif tidak membeku.",
+        "takeaway": "Kesuksesan bukan alasan untuk berhenti mengevaluasi diri."
+      }
+    ]
+  },
+  {
+    "id": 6,
+    "title": "Rework",
+    "author": "Jason Fried & David Heinemeier Hansson",
+    "category": "Bisnis",
+    "summary": "Kumpulan esai singkat yang menantang anggapan lama tentang bisnis: bahwa harus punya rencana panjang, kantor besar, rapat banyak, dan dana investor. Penulis mendorong memulai kecil, bekerja sederhana, dan membuat produk nyata secepat mungkin.",
+    "chapters": [
+      {
+        "title": "Abaikan dunia nyata versi orang lain",
+        "summary": "Banyak orang berkata bisnis kecil tidak akan berhasil. Penulis menunjukkan bahwa batasan justru bisa menjadi keuntungan jika dimanfaatkan dengan kreatif.",
+        "takeaway": "Jangan biarkan keraguan orang lain menghentikan langkahmu."
+      },
+      {
+        "title": "Mulai membuat sesuatu",
+        "summary": "Rencana bisnis yang tebal sering hanya tebakan. Lebih baik mulai membangun produk dan belajar dari kenyataan.",
+        "takeaway": "Ganti rencana panjang dengan tindakan nyata."
+      },
+      {
+        "title": "Bergerak maju",
+        "summary": "Buat versi paling sederhana yang tetap berguna, lalu luncurkan. Keputusan yang bisa diubah tidak perlu ditunda terlalu lama.",
+        "takeaway": "Luncurkan yang penting dulu, sempurnakan kemudian."
+      },
+      {
+        "title": "Produktivitas tanpa kesibukan palsu",
+        "summary": "Rapat, gangguan, dan daftar tugas yang terlalu panjang menghabiskan waktu. Fokus pada pekerjaan yang benar-benar menghasilkan kemajuan.",
+        "takeaway": "Lindungi waktu kerja dari gangguan yang tidak perlu."
+      },
+      {
+        "title": "Pesaing dan pemasaran",
+        "summary": "Meniru pesaing membuat produk kehilangan jiwa. Tunjukkan proses dan cerita di balik pekerjaan agar orang merasa dekat dengan bisnismu.",
+        "takeaway": "Jadilah dirimu sendiri dan bagikan prosesnya."
+      },
+      {
+        "title": "Merekrut dan budaya",
+        "summary": "Cari orang yang bisa menulis dengan jelas dan bekerja mandiri. Budaya kerja yang sehat dibangun dari kebiasaan sehari-hari, bukan dari slogan.",
+        "takeaway": "Budaya adalah apa yang dilakukan setiap hari."
+      }
+    ]
+  },
+  {
+    "id": 7,
+    "title": "Hooked",
+    "author": "Nir Eyal",
+    "category": "Produk",
+    "summary": "Penjelasan tentang bagaimana produk membangun kebiasaan pengguna melalui siklus empat tahap: pemicu, aksi, imbalan yang beragam, dan investasi. Buku ini juga membahas tanggung jawab etis pembuat produk.",
+    "chapters": [
+      {
+        "title": "Zona kebiasaan",
+        "summary": "Produk yang dipakai karena kebiasaan tidak lagi membutuhkan iklan terus-menerus. Kebiasaan terbentuk saat produk menjadi solusi otomatis untuk kebutuhan tertentu.",
+        "takeaway": "Pahami kebutuhan yang ingin diselesaikan pengguna secara berulang."
+      },
+      {
+        "title": "Pemicu",
+        "summary": "Pemicu eksternal seperti notifikasi dapat memulai tindakan, tetapi tujuan akhirnya adalah pemicu internal berupa emosi atau rutinitas pengguna.",
+        "takeaway": "Hubungkan produk dengan pemicu internal pengguna."
+      },
+      {
+        "title": "Aksi",
+        "summary": "Agar tindakan terjadi, motivasi harus cukup, kemampuan harus mudah, dan pemicu harus hadir. Menyederhanakan langkah adalah cara paling efektif meningkatkan aksi.",
+        "takeaway": "Kurangi hambatan sekecil apa pun."
+      },
+      {
+        "title": "Imbalan yang beragam",
+        "summary": "Imbalan yang bisa ditebak cepat membosankan. Variasi dalam hadiah sosial, sumber daya, atau rasa pencapaian membuat rasa ingin tahu tetap hidup.",
+        "takeaway": "Berikan kepuasan yang tetap menyisakan rasa penasaran."
+      },
+      {
+        "title": "Investasi",
+        "summary": "Saat pengguna menyimpan data, konten, atau usaha ke dalam produk, nilai produk meningkat dan peluang kembali semakin besar. Investasi juga memuat pemicu berikutnya.",
+        "takeaway": "Buat pengguna menanam sesuatu yang bernilai bagi mereka."
+      },
+      {
+        "title": "Tanggung jawab pembuat kebiasaan",
+        "summary": "Teknik kebiasaan bisa membantu atau merugikan. Pembuat produk perlu bertanya apakah produknya benar-benar memperbaiki kehidupan pengguna.",
+        "takeaway": "Gunakan kekuatan kebiasaan secara etis."
+      }
+    ]
+  },
+  {
+    "id": 8,
+    "title": "Made to Stick",
+    "author": "Chip Heath & Dan Heath",
+    "category": "Komunikasi",
+    "summary": "Mengapa sebagian ide mudah diingat dan menyebar, sementara ide lain cepat dilupakan? Buku ini merumuskan enam prinsip ide yang melekat: sederhana, tak terduga, konkret, kredibel, emosional, dan bercerita.",
+    "chapters": [
+      {
+        "title": "Kutukan pengetahuan",
+        "summary": "Orang yang ahli sering lupa bagaimana rasanya belum tahu. Akibatnya pesan menjadi abstrak dan sulit dipahami pendengar.",
+        "takeaway": "Sampaikan ide dari sudut pandang orang yang baru mendengarnya."
+      },
+      {
+        "title": "Sederhana",
+        "summary": "Ide yang melekat punya inti yang jelas. Menemukan satu pesan utama membantu orang mengingat dan meneruskannya.",
+        "takeaway": "Temukan inti pesan dan buang sisanya."
+      },
+      {
+        "title": "Tak terduga",
+        "summary": "Kejutan menarik perhatian, tetapi perhatian harus dipertahankan dengan rasa ingin tahu. Membuka celah pengetahuan membuat orang ingin mencari jawabannya.",
+        "takeaway": "Patahkan pola, lalu bangkitkan rasa ingin tahu."
+      },
+      {
+        "title": "Konkret",
+        "summary": "Gagasan abstrak sulit diingat. Contoh nyata, gambaran indra, dan detail spesifik membuat ide terasa hidup.",
+        "takeaway": "Ubah konsep abstrak menjadi gambaran yang bisa dibayangkan."
+      },
+      {
+        "title": "Kredibel",
+        "summary": "Orang perlu alasan untuk percaya. Detail yang bisa diuji, statistik yang diberi konteks, dan pengalaman langsung memperkuat kepercayaan.",
+        "takeaway": "Bantu orang menguji kebenaran ide sendiri."
+      },
+      {
+        "title": "Emosional dan bercerita",
+        "summary": "Orang peduli pada manusia, bukan angka semata. Cerita membuat orang membayangkan diri mereka bertindak dan mengingat pesan lebih lama.",
+        "takeaway": "Sentuh perasaan dan sampaikan lewat cerita."
+      }
+    ]
+  },
+  {
+    "id": 9,
+    "title": "The Mom Test",
+    "author": "Rob Fitzpatrick",
+    "category": "Startup",
+    "summary": "Panduan praktis berbicara dengan calon pelanggan tanpa tertipu pujian sopan. Fitzpatrick menjelaskan cara mengajukan pertanyaan tentang kehidupan nyata orang, bukan tentang ide kita, agar mendapat jawaban yang jujur.",
+    "chapters": [
+      {
+        "title": "Mengapa bertanya itu sulit",
+        "summary": "Orang cenderung memberi jawaban yang menyenangkan, bahkan ibu kita sendiri. Karena itu pertanyaan tentang pendapat terhadap ide sering menghasilkan data palsu.",
+        "takeaway": "Jangan minta orang menilai ide; pelajari kehidupan mereka."
+      },
+      {
+        "title": "Aturan Mom Test",
+        "summary": "Bicarakan hidup mereka, tanyakan hal spesifik di masa lalu, dan lebih banyak mendengarkan. Pertanyaan seperti ini tetap jujur bahkan jika ditanyakan kepada ibu sendiri.",
+        "takeaway": "Tanyakan fakta masa lalu, bukan pendapat masa depan."
+      },
+      {
+        "title": "Menghindari data buruk",
+        "summary": "Pujian, basa-basi, dan janji samar adalah sinyal bahaya. Alihkan pembicaraan ke kejadian nyata dan perilaku yang sudah dilakukan.",
+        "takeaway": "Waspadai pujian dan komitmen yang kabur."
+      },
+      {
+        "title": "Mengajukan pertanyaan penting",
+        "summary": "Ada pertanyaan yang menakutkan karena jawabannya bisa menghancurkan ide kita. Justru pertanyaan itulah yang paling perlu diajukan.",
+        "takeaway": "Cari kebenaran yang bisa mengubah keputusan."
+      },
+      {
+        "title": "Menjaga percakapan tetap santai",
+        "summary": "Wawancara pelanggan tidak harus terasa formal. Percakapan ringan membuat orang bercerita lebih terbuka.",
+        "takeaway": "Buat orang lupa bahwa mereka sedang diwawancarai."
+      },
+      {
+        "title": "Komitmen dan kemajuan",
+        "summary": "Minat sejati terlihat dari komitmen berupa waktu, reputasi, atau uang. Setelah percakapan, nilai apakah ada langkah maju yang nyata.",
+        "takeaway": "Ukur minat dari tindakan, bukan kata-kata."
+      }
+    ]
+  },
+  {
+    "id": 10,
+    "title": "Steal Like an Artist",
+    "author": "Austin Kleon",
+    "category": "Kreativitas",
+    "summary": "Manifesto ringkas dan penuh ilustrasi tentang kreativitas. Kleon berpendapat bahwa tidak ada karya yang sepenuhnya orisinal, dan seniman hebat belajar dengan mengumpulkan, meniru, lalu mengubah pengaruh menjadi suara sendiri.",
+    "chapters": [
+      {
+        "title": "Curi seperti seniman",
+        "summary": "Semua karya lahir dari pengaruh. Seniman yang baik memilih pengaruhnya dengan cermat dan mengubahnya, bukan menyalin mentah-mentah.",
+        "takeaway": "Pelajari karya yang kamu kagumi, lalu buat sesuatu yang baru darinya."
+      },
+      {
+        "title": "Jangan menunggu sampai tahu siapa dirimu",
+        "summary": "Jati diri kreatif ditemukan sambil berkarya. Meniru di awal adalah cara belajar, dan perlahan gaya pribadi akan muncul.",
+        "takeaway": "Mulai berkarya sekarang, identitas akan menyusul."
+      },
+      {
+        "title": "Tulis buku yang ingin kamu baca",
+        "summary": "Karya terbaik sering lahir dari keinginan akan sesuatu yang belum ada. Jadikan selera pribadimu sebagai panduan.",
+        "takeaway": "Buat karya yang kamu sendiri ingin nikmati."
+      },
+      {
+        "title": "Gunakan tanganmu",
+        "summary": "Bekerja secara fisik dengan kertas, pena, atau alat nyata membantu pikiran keluar dari layar dan menemukan ide baru.",
+        "takeaway": "Selangi kerja digital dengan kerja tangan."
+      },
+      {
+        "title": "Proyek sampingan itu penting",
+        "summary": "Hobi dan proyek kecil sering menjadi sumber ide segar dan bahkan karier baru. Rasa bermain menjaga kreativitas tetap hidup.",
+        "takeaway": "Beri ruang untuk proyek yang menyenangkan tanpa tekanan."
+      },
+      {
+        "title": "Kreativitas adalah pengurangan",
+        "summary": "Batasan membantu fokus. Menjauh dari gangguan dan membangun kebiasaan kerja membuat ide bisa diselesaikan.",
+        "takeaway": "Batasi pilihan agar karya bisa selesai."
+      }
+    ]
+  },
+  {
+    "id": 11,
+    "title": "Delivering Happiness",
+    "author": "Tony Hsieh",
+    "category": "Budaya Kerja",
+    "summary": "Kisah Tony Hsieh membangun Zappos dari toko sepatu daring menjadi perusahaan yang terkenal karena layanan pelanggan dan budayanya. Ia menunjukkan bahwa kebahagiaan karyawan dan pelanggan bisa menjadi strategi bisnis yang kuat.",
+    "chapters": [
+      {
+        "title": "Pelajaran dari usaha pertama",
+        "summary": "Sejak kecil Hsieh suka berbisnis, lalu mendirikan LinkExchange yang tumbuh cepat tetapi kehilangan rasa senang. Pengalaman itu mengajarinya pentingnya budaya.",
+        "takeaway": "Kesuksesan tanpa kebahagiaan terasa hampa."
+      },
+      {
+        "title": "Bertaruh pada Zappos",
+        "summary": "Hsieh berinvestasi lalu ikut memimpin Zappos saat bisnis sepatu daring masih diragukan. Keyakinan pada layanan pelanggan menjadi pembeda.",
+        "takeaway": "Pilih bisnis yang kamu yakini dalam jangka panjang."
+      },
+      {
+        "title": "Layanan sebagai merek",
+        "summary": "Zappos memberi pengiriman mudah, retur gratis, dan layanan telepon yang ramah. Pengalaman pelanggan menjadi pemasaran terbaik.",
+        "takeaway": "Jadikan layanan pelanggan sebagai identitas merek."
+      },
+      {
+        "title": "Budaya dan nilai inti",
+        "summary": "Zappos merumuskan nilai inti dan merekrut serta memberhentikan orang berdasarkan kesesuaian budaya. Karyawan yang bahagia melayani pelanggan dengan tulus.",
+        "takeaway": "Budaya yang jelas menjaga perusahaan tetap utuh saat tumbuh."
+      },
+      {
+        "title": "Pelatihan dan kepercayaan",
+        "summary": "Karyawan layanan diberi kebebasan untuk membantu pelanggan tanpa skrip kaku. Kepercayaan ini menciptakan hubungan yang berkesan.",
+        "takeaway": "Percayai tim untuk melakukan hal yang benar bagi pelanggan."
+      },
+      {
+        "title": "Kebahagiaan sebagai tujuan",
+        "summary": "Hsieh mengaitkan kebahagiaan dengan rasa kendali, kemajuan, keterhubungan, dan makna. Kerangka ini diterapkan pada karyawan, pelanggan, dan diri sendiri.",
+        "takeaway": "Bangun bisnis yang memberi makna, bukan hanya keuntungan."
+      }
+    ]
+  },
+  {
+    "id": 12,
+    "title": "The E-Myth Revisited",
+    "author": "Michael E. Gerber",
+    "category": "Bisnis",
+    "summary": "Banyak usaha kecil gagal karena didirikan oleh teknisi yang ahli melakukan pekerjaan, tetapi tidak tahu cara membangun bisnis. Gerber menjelaskan cara bekerja pada bisnis, bukan hanya di dalam bisnis, dengan sistem yang bisa berjalan konsisten.",
+    "chapters": [
+      {
+        "title": "Mitos kewirausahaan",
+        "summary": "Anggapan bahwa orang yang ahli dalam suatu pekerjaan pasti bisa menjalankan bisnis di bidang itu sering keliru. Keahlian teknis saja tidak cukup.",
+        "takeaway": "Menjalankan bisnis adalah keterampilan yang berbeda dari mengerjakan jasanya."
+      },
+      {
+        "title": "Pengusaha, manajer, dan teknisi",
+        "summary": "Di dalam setiap pemilik usaha ada tiga peran: pengusaha yang bermimpi, manajer yang menata, dan teknisi yang mengerjakan. Ketidakseimbangan membuat bisnis bergantung pada pemiliknya.",
+        "takeaway": "Kenali peran mana yang terlalu mendominasi dirimu."
+      },
+      {
+        "title": "Masa bayi, remaja, dan dewasa",
+        "summary": "Bisnis berkembang dari tahap ketika pemilik mengerjakan semuanya, ke tahap tumbuh yang kacau, hingga tahap matang yang tertata. Memahami tahap ini membantu menghindari krisis.",
+        "takeaway": "Bangun fondasi sistem sebelum bisnis tumbuh besar."
+      },
+      {
+        "title": "Sudut pandang wirausaha",
+        "summary": "Bayangkan bisnis sebagai prototipe yang bisa direplikasi, seperti waralaba. Tujuannya adalah bisnis yang bekerja tanpa harus selalu bergantung pada pemilik.",
+        "takeaway": "Rancang bisnis yang bisa berjalan dengan sistem."
+      },
+      {
+        "title": "Bekerja pada bisnis",
+        "summary": "Strategi, sistem, dan orang harus dirancang agar hasilnya konsisten. Manual operasi membuat kualitas tidak bergantung pada ingatan satu orang.",
+        "takeaway": "Dokumentasikan cara kerja agar bisa diulang."
+      },
+      {
+        "title": "Inovasi, kuantifikasi, dan orkestrasi",
+        "summary": "Perbaikan terus-menerus membutuhkan inovasi yang diuji, angka yang diukur, dan proses yang dijalankan secara konsisten.",
+        "takeaway": "Ukur, perbaiki, lalu jadikan kebiasaan."
+      }
+    ]
+  },
+  {
+    "id": 13,
+    "title": "Blue Ocean Strategy",
+    "author": "W. Chan Kim & Renée Mauborgne",
+    "category": "Strategi",
+    "summary": "Alih-alih bersaing di pasar yang penuh pesaing atau samudra merah, perusahaan bisa menciptakan ruang pasar baru atau samudra biru. Buku ini menawarkan alat untuk membuat persaingan menjadi tidak relevan melalui inovasi nilai.",
+    "chapters": [
+      {
+        "title": "Menciptakan samudra biru",
+        "summary": "Persaingan ketat membuat produk mirip dan harga turun. Samudra biru lahir ketika perusahaan menciptakan permintaan baru, bukan berebut permintaan yang ada.",
+        "takeaway": "Cari ruang pasar baru, bukan hanya mengalahkan pesaing."
+      },
+      {
+        "title": "Inovasi nilai",
+        "summary": "Strategi ini mengejar diferensiasi dan biaya rendah sekaligus. Nilai bagi pembeli naik sementara biaya perusahaan turun.",
+        "takeaway": "Tingkatkan nilai dan turunkan biaya secara bersamaan."
+      },
+      {
+        "title": "Kanvas strategi",
+        "summary": "Kanvas strategi memetakan faktor yang diperebutkan industri dan posisi para pemain. Dari situ terlihat peluang untuk tampil berbeda.",
+        "takeaway": "Gambar kondisi industri agar peluang baru terlihat."
+      },
+      {
+        "title": "Kerangka empat tindakan",
+        "summary": "Empat pertanyaan membantu merancang kurva nilai baru: faktor apa yang dihapus, dikurangi, ditingkatkan, dan diciptakan.",
+        "takeaway": "Berani menghapus hal yang dianggap wajib oleh industri."
+      },
+      {
+        "title": "Menjangkau non-pelanggan",
+        "summary": "Permintaan baru sering datang dari orang yang belum menjadi pelanggan. Memahami alasan mereka menjauh membuka pasar yang lebih luas.",
+        "takeaway": "Pelajari orang yang belum memakai produkmu."
+      },
+      {
+        "title": "Eksekusi yang adil",
+        "summary": "Strategi baru perlu dukungan orang yang menjalankannya. Proses yang adil, dengan keterlibatan dan penjelasan, membangun kepercayaan dan komitmen.",
+        "takeaway": "Libatkan orang sejak awal agar strategi dijalankan sepenuh hati."
+      }
+    ]
+  },
+  {
+    "id": 14,
+    "title": "Crossing the Chasm",
+    "author": "Geoffrey A. Moore",
+    "category": "Pemasaran",
+    "summary": "Produk teknologi sering disukai para pengadopsi awal tetapi gagal menembus pasar utama. Moore menjelaskan jurang di antara keduanya dan strategi fokus untuk menyeberanginya.",
+    "chapters": [
+      {
+        "title": "Siklus adopsi teknologi",
+        "summary": "Pelanggan teknologi terbagi menjadi inovator, pengadopsi awal, mayoritas awal, mayoritas akhir, dan kaum tertinggal. Setiap kelompok punya motivasi berbeda.",
+        "takeaway": "Pahami siapa yang membeli dan mengapa."
+      },
+      {
+        "title": "Jurang di antara pasar",
+        "summary": "Pengadopsi awal menyukai perubahan, sedangkan mayoritas awal ingin solusi yang terbukti. Perbedaan ini menciptakan jurang yang menjatuhkan banyak produk.",
+        "takeaway": "Strategi yang berhasil di awal belum tentu cocok untuk pasar utama."
+      },
+      {
+        "title": "Memilih pasar sasaran",
+        "summary": "Untuk menyeberang, pilih satu ceruk pasar yang punya masalah mendesak dan bisa dikuasai. Kemenangan kecil menjadi batu loncatan.",
+        "takeaway": "Fokus pada satu segmen sebelum memperluas pasar."
+      },
+      {
+        "title": "Produk utuh",
+        "summary": "Mayoritas awal membeli solusi lengkap, termasuk layanan, dukungan, dan pelengkap. Produk inti saja sering belum cukup.",
+        "takeaway": "Lengkapi produk dengan semua yang dibutuhkan pelanggan."
+      },
+      {
+        "title": "Menentukan posisi dan pesaing",
+        "summary": "Posisi yang jelas membantu pelanggan memahami nilai produk. Menyebut pesaing dan pembeda membuat pilihan terasa aman.",
+        "takeaway": "Jadikan produk sebagai pilihan yang mudah dipahami."
+      },
+      {
+        "title": "Strategi setelah menyeberang",
+        "summary": "Setelah ceruk dikuasai, perusahaan dapat memperluas ke segmen tetangga. Distribusi dan kemitraan menjadi penting untuk menjangkau pasar lebih luas.",
+        "takeaway": "Perluas secara bertahap dari basis yang sudah kuat."
+      }
+    ]
+  },
+  {
+    "id": 15,
+    "title": "Measure What Matters",
+    "author": "John Doerr",
+    "category": "Manajemen",
+    "summary": "John Doerr memperkenalkan OKR, sistem penetapan tujuan yang dipakai Intel dan Google. Dengan tujuan yang jelas dan hasil kunci yang terukur, organisasi dapat menyelaraskan kerja dan menjaga fokus.",
+    "chapters": [
+      {
+        "title": "Google bertemu OKR",
+        "summary": "Doerr membawa OKR dari Intel ke Google yang masih muda. Sistem ini membantu pendiri menyelaraskan ambisi besar dengan pekerjaan sehari-hari.",
+        "takeaway": "Tujuan besar perlu diterjemahkan menjadi hasil yang terukur."
+      },
+      {
+        "title": "Fokus dan komitmen",
+        "summary": "OKR memaksa organisasi memilih prioritas. Tujuan yang terlalu banyak membuat perhatian terpecah.",
+        "takeaway": "Pilih sedikit tujuan yang paling penting."
+      },
+      {
+        "title": "Keselarasan dan keterhubungan",
+        "summary": "Ketika tujuan dibagikan secara terbuka, tim melihat bagaimana pekerjaan mereka saling terkait. Transparansi mengurangi kerja yang tumpang tindih.",
+        "takeaway": "Buat tujuan terlihat oleh semua orang."
+      },
+      {
+        "title": "Pelacakan untuk pertanggungjawaban",
+        "summary": "OKR ditinjau secara berkala agar kemajuan terlihat dan hambatan bisa dibahas. Penilaian rutin menjaga tujuan tetap hidup.",
+        "takeaway": "Tinjau kemajuan secara teratur, bukan hanya di akhir."
+      },
+      {
+        "title": "Mendorong hal luar biasa",
+        "summary": "Tujuan yang menantang mendorong tim melampaui hasil biasa. Tidak tercapai sepenuhnya masih bisa berarti kemajuan besar.",
+        "takeaway": "Berani menetapkan tujuan yang membuat tim meregangkan kemampuan."
+      },
+      {
+        "title": "Budaya dan percakapan berkelanjutan",
+        "summary": "Tujuan saja tidak cukup tanpa percakapan rutin, umpan balik, dan pengakuan. Manajemen kinerja yang berkelanjutan menjaga orang tetap terlibat.",
+        "takeaway": "Padukan target dengan dialog yang manusiawi."
+      }
+    ]
+  },
+  {
+    "id": 16,
+    "title": "The Innovator's Dilemma",
+    "author": "Clayton M. Christensen",
+    "category": "Inovasi",
+    "summary": "Mengapa perusahaan hebat yang dikelola dengan baik justru bisa gagal ketika teknologi berubah? Christensen menjelaskan inovasi disruptif yang awalnya tampak lebih sederhana dan murah, lalu perlahan menggeser pemimpin pasar.",
+    "chapters": [
+      {
+        "title": "Kegagalan perusahaan yang dikelola baik",
+        "summary": "Perusahaan mapan sering mendengarkan pelanggan terbaiknya dan berinvestasi pada produk yang lebih canggih. Keputusan yang tampak rasional ini bisa membuat mereka melewatkan perubahan besar.",
+        "takeaway": "Praktik manajemen yang baik tidak selalu melindungi dari disrupsi."
+      },
+      {
+        "title": "Inovasi bertahan dan disruptif",
+        "summary": "Inovasi bertahan memperbaiki produk untuk pelanggan yang ada. Inovasi disruptif menawarkan sesuatu yang lebih sederhana, murah, atau mudah, lalu berkembang hingga memenuhi kebutuhan pasar utama.",
+        "takeaway": "Waspadai pesaing yang awalnya tampak kurang bagus."
+      },
+      {
+        "title": "Peluang di pasar baru",
+        "summary": "Teknologi disruptif sering menemukan pijakan di pasar baru atau pelanggan yang kurang terlayani. Di sana, pemimpin pasar jarang tertarik bersaing.",
+        "takeaway": "Pasar kecil hari ini bisa menjadi pasar besar esok hari."
+      },
+      {
+        "title": "Kebutuhan pelanggan dan kinerja",
+        "summary": "Perusahaan terus meningkatkan kinerja hingga melampaui kebutuhan pelanggan. Saat itu, faktor lain seperti kemudahan dan harga menjadi lebih penting.",
+        "takeaway": "Lebih baik tidak selalu berarti lebih bernilai bagi pelanggan."
+      },
+      {
+        "title": "Organisasi kecil yang lincah",
+        "summary": "Nilai dan proses perusahaan menentukan apa yang bisa dan tidak bisa dilakukannya. Unit kecil yang mandiri lebih mampu mengejar peluang disruptif.",
+        "takeaway": "Beri inovasi baru ruang terpisah untuk tumbuh."
+      },
+      {
+        "title": "Menemukan pasar yang belum ada",
+        "summary": "Untuk inovasi disruptif, riset pasar tradisional sering tidak cukup karena pasarnya belum terbentuk. Belajar lewat eksperimen menjadi kunci.",
+        "takeaway": "Temukan pasar baru dengan mencoba, bukan hanya meramal."
+      }
+    ]
+  },
+  {
+    "id": 17,
+    "title": "Building a StoryBrand",
+    "author": "Donald Miller",
+    "category": "Pemasaran",
+    "summary": "Pelanggan tidak membeli produk terbaik, melainkan produk yang paling mudah mereka pahami. Miller memakai kerangka cerita tujuh bagian agar merek menempatkan pelanggan sebagai tokoh utama dan dirinya sebagai pemandu.",
+    "chapters": [
+      {
+        "title": "Mengapa cerita bekerja",
+        "summary": "Otak manusia tertarik pada cerita yang jelas dan menghemat energi. Pesan pemasaran yang rumit membuat pelanggan kehilangan minat.",
+        "takeaway": "Buat pesan sesederhana mungkin agar mudah dipahami."
+      },
+      {
+        "title": "Tokoh yang punya masalah",
+        "summary": "Setiap cerita dimulai dengan tokoh yang menginginkan sesuatu. Dalam pemasaran, tokoh itu adalah pelanggan, dan merek perlu memahami masalah mereka.",
+        "takeaway": "Jadikan pelanggan sebagai tokoh utama cerita."
+      },
+      {
+        "title": "Masalah di tiga tingkat",
+        "summary": "Pelanggan menghadapi masalah eksternal, internal, dan filosofis. Merek yang memahami keresahan batin pelanggan terasa lebih relevan.",
+        "takeaway": "Bicarakan juga perasaan dan makna di balik masalah."
+      },
+      {
+        "title": "Pemandu yang berempati",
+        "summary": "Merek sebaiknya berperan sebagai pemandu, bukan pahlawan. Empati dan kewibawaan membuat pelanggan percaya untuk dibantu.",
+        "takeaway": "Tunjukkan bahwa kamu memahami dan mampu membantu."
+      },
+      {
+        "title": "Rencana dan ajakan bertindak",
+        "summary": "Pelanggan butuh rencana sederhana dan ajakan yang jelas untuk bertindak. Tanpa langkah yang jelas, mereka cenderung menunda.",
+        "takeaway": "Berikan langkah mudah dan ajakan yang tegas."
+      },
+      {
+        "title": "Menghindari kegagalan dan menuju keberhasilan",
+        "summary": "Cerita yang kuat menunjukkan apa yang dipertaruhkan jika tidak bertindak dan seperti apa akhir yang bahagia. Gambaran hasil membantu pelanggan memutuskan.",
+        "takeaway": "Tunjukkan risiko dan hasil baik secara jelas."
+      }
+    ]
+  },
+  {
+    "id": 18,
+    "title": "The $100 Startup",
+    "author": "Chris Guillebeau",
+    "category": "Kewirausahaan",
+    "summary": "Kisah orang-orang yang memulai usaha kecil dengan modal sangat sedikit dan mengubah keterampilan atau minat menjadi penghasilan. Guillebeau menekankan nilai bagi orang lain, kebebasan, dan memulai tanpa menunggu sempurna.",
+    "chapters": [
+      {
+        "title": "Kebangkitan usaha mikro",
+        "summary": "Banyak orang membangun bisnis kecil yang memberi kebebasan tanpa kantor besar atau investor. Mereka memulai dari keterampilan dan minat yang sudah dimiliki.",
+        "takeaway": "Bisnis kecil bisa memberi kebebasan yang besar."
+      },
+      {
+        "title": "Temukan titik temu",
+        "summary": "Bisnis yang baik berada di pertemuan antara apa yang kamu sukai atau kuasai dan apa yang dibutuhkan orang lain. Gairah saja tidak cukup tanpa nilai bagi pembeli.",
+        "takeaway": "Ubah minat menjadi sesuatu yang berguna bagi orang lain."
+      },
+      {
+        "title": "Berikan nilai",
+        "summary": "Orang membayar untuk hal yang membuat hidup mereka lebih mudah, lebih menyenangkan, atau lebih bermakna. Memahami kebutuhan ini adalah inti penawaran.",
+        "takeaway": "Fokus pada manfaat nyata bagi pelanggan."
+      },
+      {
+        "title": "Mulai dengan modal kecil",
+        "summary": "Banyak usaha dalam buku ini dimulai dengan biaya rendah, memanfaatkan alat yang sudah ada. Menguji ide secara kecil mengurangi risiko.",
+        "takeaway": "Mulai kecil dan belajar dari pelanggan pertama."
+      },
+      {
+        "title": "Luncurkan dan tawarkan",
+        "summary": "Peluncuran tidak harus besar. Penawaran yang jelas, harga yang masuk akal, dan komunikasi yang jujur membantu mendapatkan pembeli awal.",
+        "takeaway": "Buat penawaran yang mudah dipahami dan segera tawarkan."
+      },
+      {
+        "title": "Tumbuh dengan sengaja",
+        "summary": "Tidak semua bisnis harus menjadi besar. Sebagian pemilik memilih tetap kecil agar tetap bebas dan bahagia.",
+        "takeaway": "Tentukan sendiri ukuran sukses yang kamu inginkan."
+      }
+    ]
+  }
+]

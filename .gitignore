@@ -1,0 +1,9 @@
+node_modules/
+dist/
+previews/
+tools/
+_ref/
+src-backup-review/
+review/
+.DS_Store
+*.log
